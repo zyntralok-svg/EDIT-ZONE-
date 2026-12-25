@@ -25,18 +25,35 @@ footer{padding:32px 0;border-top:1px solid var(--line);background:#08090b}.foote
 
 .auth-area{display:flex;align-items:center;gap:9px}.auth-btn{border:1px solid #c6ff4d88;background:transparent;color:var(--lime);padding:10px 13px;border-radius:4px;font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase}.auth-status{position:fixed;right:18px;top:90px;z-index:30;max-width:min(360px,calc(100% - 36px));padding:15px 18px;background:#111318;border:1px solid #c6ff4d55;color:#f4f5f6;font-size:12px;line-height:1.6;box-shadow:0 12px 40px #0008;display:none}.auth-status.show{display:block}.auth-status strong{color:var(--lime)}
 @media(max-width:760px){.auth-area{gap:6px}.auth-btn{padding:9px 10px;font-size:9px}.navcta{display:none}}
+
+/* YouTube, gallery and page navigation updates */
+.youtube-section{background:#0d0f12}
+.youtube-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.youtube-card{background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.youtube-frame{aspect-ratio:9/16;background:#050505;position:relative;overflow:hidden;padding:0}.youtube-frame iframe{width:100%;height:100%;border:0;display:block}
+.youtube-frame .yt-mark{font-size:42px;color:#ff3030}
+.youtube-frame p{color:#b9bec5;font-size:12px;line-height:1.6;max-width:300px}
+.youtube-info{padding:18px}
+.youtube-info small{color:var(--lime);font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.youtube-info h3{font-size:16px;margin:8px 0 14px;text-transform:uppercase}
+.youtube-link{display:inline-flex;background:var(--lime);color:#10140a;padding:11px 14px;font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+.gallery-note{color:var(--muted);font-size:12px;line-height:1.7;margin-top:18px}
+.back-top{position:fixed;right:20px;bottom:20px;z-index:25;width:46px;height:46px;border:1px solid #c6ff4d88;border-radius:50%;background:#c6ff4d;color:#10140a;font-size:22px;font-weight:900;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s}
+.back-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+@media(max-width:650px){.youtube-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <div class="noise"></div><div class="auth-status" id="authStatus" role="status" aria-live="polite"></div>
 <header class="topbar"><div class="wrap nav">
 <a class="brand" href="#home">EDIT <span>ZONE.</span></a>
-<nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+<nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#work">Photos</a><a href="#videos">Videos</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
 <div class="auth-area"><a class="navcta" href="#contact">Start a project ↗</a><button class="auth-btn" id="googleLoginBtn" type="button">Admin Login</button><button class="auth-btn" id="logoutBtn" type="button" hidden>Logout</button></div><button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid">
-<div class="reveal show"><div class="eyebrow">Independent creative editing studio</div><h1>MAKE<br>IT LOOK<br><em>EPIC.</em></h1><p>We turn raw footage into scroll-stopping stories. Sharp cuts, cinematic colour, powerful sound and visuals with a purpose.</p><div class="hero-actions"><a class="btn" href="#work">Explore our work <span>↗</span></a><a class="btn-outline" href="#contact">Let's talk</a></div><div class="hero-note"><div><b>01</b>Story first</div><div><b>02</b>Detail obsessed</div><div><b>03</b>Made to move</div></div></div>
+<div class="reveal show"><div class="eyebrow">Independent creative editing studio</div><h1>MAKE<br>IT LOOK<br><em>EPIC.</em></h1><p>Welcome to EDIT ZONE — my creative space for video edits, visual experiments and YouTube content. Explore the gallery and watch my work.</p><div class="hero-actions"><a class="btn" href="#work">Explore our work <span>↗</span></a><a class="btn-outline" href="https://www.youtube.com/@SACHIDANANDMISHRA-n7z" target="_blank" rel="noopener">My YouTube ↗</a></div><div class="hero-note"><div><b>01</b>Story first</div><div><b>02</b>Detail obsessed</div><div><b>03</b>Made to move</div></div></div>
 <div class="hero-art reveal"><div class="orbit"><div class="play-core"><svg viewBox="0 0 100 100"><path d="M34 20 L80 50 L34 80 Z"/></svg></div><div class="float-tag tag1">✦ Edit with intent</div><div class="float-tag tag2">Visual storytelling</div><div class="float-tag tag3">EST. 2026</div></div></div>
 </div></section>
 <div class="ticker"><div class="ticker-track"><span>EDIT ZONE</span> • VIDEO EDITING • REELS & SHORTS • CINEMATIC STORIES • THUMBNAILS • COLOUR GRADING • <span>EDIT ZONE</span> • VIDEO EDITING • REELS & SHORTS • CINEMATIC STORIES • THUMBNAILS • COLOUR GRADING •</div></div>
@@ -57,6 +74,16 @@ footer{padding:32px 0;border-top:1px solid var(--line);background:#08090b}.foote
 <article class="work-card reveal" data-kind="thumbnail" data-title="Bold Gaming Thumbnail"><div class="work-thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=85" alt="Gaming setup"></div><div class="work-info"><small>Thumbnail</small><h3>Gaming Visual Concept</h3></div></article>
 </div></div></section>
 <section class="showreel"><div class="wrap"><div class="reel-box reveal"><div class="reel-content"><div class="kicker">The EDIT ZONE feeling</div><h2>EVERY FRAME<br>HAS A PURPOSE.</h2><p style="color:#aab0b7;font-size:12px">Your footage. Our creative finish.</p><a class="btn" href="#contact">Create your edit ↗</a></div></div></div></section>
+
+<section class="youtube-section" id="videos"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">Watch on YouTube / 03</div><h2>Featured<br>videos.</h2></div><p>Watch these two selected Shorts directly on the EDIT ZONE website.</p></div>
+<div class="youtube-grid">
+<article class="youtube-card reveal"><div class="youtube-frame"><iframe src="https://www.youtube.com/embed/RUDOHIr2xc4" title="EDIT ZONE featured YouTube Short 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="youtube-info"><small>Featured Short / 01</small><h3>Watch Short 01</h3><a class="youtube-link" href="https://youtube.com/shorts/RUDOHIr2xc4" target="_blank" rel="noopener">Open on YouTube ↗</a></div></article>
+<article class="youtube-card reveal"><div class="youtube-frame"><iframe src="https://www.youtube.com/embed/QPiJv0xKJuk" title="EDIT ZONE featured YouTube Short 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="youtube-info"><small>Featured Short / 02</small><h3>Watch Short 02</h3><a class="youtube-link" href="https://youtube.com/shorts/QPiJv0xKJuk" target="_blank" rel="noopener">Open on YouTube ↗</a></div></article>
+</div>
+<div style="margin-top:26px"><a class="btn" href="https://www.youtube.com/@SACHIDANANDMISHRA-n7z" target="_blank" rel="noopener">Visit My YouTube Channel ↗</a></div>
+</div></section>
+
 <section class="pricing" id="pricing"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">Clear starting points / 03</div><h2>Plan your<br>next edit.</h2></div><p>Choose a service and adjust the details to see an instant estimated starting price in INR.</p></div>
 <div class="price-layout reveal"><div class="price-panel"><h3>Build your estimate</h3>
 <div class="field"><label for="serviceType">Editing service</label><select id="serviceType"><option value="short">Reel / Short video</option><option value="youtube">YouTube video</option><option value="thumbnail">Thumbnail design</option><option value="cinematic">Cinematic edit</option></select></div>
@@ -67,12 +94,13 @@ footer{padding:32px 0;border-top:1px solid var(--line);background:#08090b}.foote
 </div><div class="estimate"><div class="kicker">Your estimate</div><h3>Estimated project range</h3><div class="price-total" id="totalPrice">₹499–₹749</div><p id="estimateText">For 1 Reel / Short video with standard editing and regular delivery.</p><a class="btn" href="#contact" id="estimateCta">Discuss this project ↗</a><p class="fine">Indicative starting estimate only. Final quote depends on footage length, complexity, revisions and deadline. No payment is collected on this page.</p></div></div>
 <div class="price-list reveal"><div class="price-card"><h4>Starter</h4><strong>From ₹299</strong><p>Simple cuts, clean captions and basic polish for short-form content.</p></div><div class="price-card featured"><h4>Creator</h4><strong>From ₹799</strong><p>Dynamic pacing, motion accents, sound design and a stronger visual finish.</p></div><div class="price-card"><h4>Signature</h4><strong>Custom quote</strong><p>Advanced storytelling, detailed grading and tailored creative direction.</p></div></div>
 </div></section>
-<section id="about"><div class="wrap about-grid"><div class="about-visual reveal"><strong>EZ.</strong><small>EDIT ZONE / CREATIVE STUDIO</small></div><div class="about-copy reveal"><div class="kicker">Behind the edits / 04</div><h2>Not just cuts.<br>It's a feeling.</h2><p>EDIT ZONE is an independent video-editing brand built around one idea: make every second count. We focus on clean storytelling, thoughtful pacing and a cinematic finish that helps creators and brands present their best work.</p><p>Whether you're building a YouTube channel, growing on short-form platforms or promoting a product, let's shape your footage into something memorable.</p><div class="stats"><div><b>01:01</b><span>Frame by frame</span></div><div><b>4K</b><span>Detail mindset</span></div><div><b>100%</b><span>Creative focus</span></div></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap contact-grid"><div class="contact-copy reveal"><div class="kicker">Have a project? / 05</div><h2>LET'S MAKE<br>IT HAPPEN.</h2><p>Tell us what you're creating. Share the type of edit, deadline and a few details — we'll shape the next step together.</p><div style="margin-top:28px;color:var(--lime);font-size:11px;letter-spacing:2px">INSTAGRAM CONTACT — COMING SOON</div><p style="font-size:11px">Instagram handle will be added when your account is ready.</p></div>
+<section id="about"><div class="wrap about-grid"><div class="about-visual reveal"><strong>EZ.</strong><small>EDIT ZONE / CREATIVE STUDIO</small></div><div class="about-copy reveal"><div class="kicker">Creator / EDIT ZONE</div><h2>Hi, I'm<br>Sachidanand.</h2><p>I am Sachidanand Mishra, the creator behind EDIT ZONE. This website is my space to showcase creative edits, visual concepts and YouTube videos.</p><p>Explore the photo gallery, watch my featured videos and visit my YouTube channel to see more.</p><div class="stats"><div><b>01:01</b><span>Frame by frame</span></div><div><b>4K</b><span>Detail mindset</span></div><div><b>100%</b><span>Creative focus</span></div></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div class="contact-copy reveal"><div class="kicker">Have a project? / 05</div><h2>LET'S MAKE<br>IT HAPPEN.</h2><p>Tell us what you're creating. Share the type of edit, deadline and a few details — we'll shape the next step together.</p><div style="margin-top:28px"><a class="btn" href="https://www.youtube.com/@SACHIDANANDMISHRA-n7z" target="_blank" rel="noopener">Visit My YouTube Channel ↗</a></div></div>
 <form class="contact-form reveal" id="briefForm"><div class="kicker">Project brief</div><div class="field"><label for="clientName">Your name</label><input id="clientName" type="text" placeholder="Enter your name" required></div><div class="field"><label for="clientService">What do you need?</label><select id="clientService"><option>Reels / Shorts editing</option><option>YouTube video editing</option><option>Thumbnail design</option><option>Cinematic video editing</option><option>Other / Not sure</option></select></div><div class="field"><label for="clientBudget">Approx. budget (₹)</label><input id="clientBudget" type="number" min="0" placeholder="Your budget (optional)"></div><div class="field"><label for="clientDetails">Project details</label><textarea id="clientDetails" placeholder="Tell us about your video, length, style and deadline..." required></textarea></div><button class="btn" type="submit">Prepare project brief ↗</button><div class="form-status" id="formStatus" aria-live="polite"></div><div class="form-note">This demo prepares and copies your project brief. A live contact form needs your chosen email or form service connected before publishing.</div></form>
 </div></section>
 </main>
-<footer><div class="wrap footer-row"><a class="brand" href="#home">EDIT <span>ZONE.</span></a><p>© 2026 EDIT ZONE. MADE TO MOVE.</p><div class="social"><a href="#work">Portfolio</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div></div></footer>
+<footer><div class="wrap footer-row"><a class="brand" href="#home">EDIT <span>ZONE.</span></a><p>© 2026 EDIT ZONE. MADE TO MOVE.</p><div class="social"><a href="https://www.youtube.com/@SACHIDANANDMISHRA-n7z" target="_blank" rel="noopener">YouTube Channel ↗</a></div></div></footer>
+<button class="back-top" id="backTop" type="button" aria-label="Scroll to top">↑</button>
 <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-label="Portfolio preview"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Close preview">×</button><div class="modal-screen"><div><h3 id="modalTitle">PROJECT PREVIEW</h3><p>This is a portfolio concept preview. Add your own exported video or finished design here to show real client work.</p><div class="modal-caption">EDIT ZONE / SELECTED WORK</div></div></div></div></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -101,6 +129,9 @@ googleLoginBtn.addEventListener('click',async()=>{
 logoutBtn.addEventListener('click',async()=>{const {error}=await supabaseClient.auth.signOut();if(error)showAuthMessage('Logout error: '+error.message);else{authStatus.classList.remove('show');renderAuth(null);}});
 supabaseClient.auth.getSession().then(({data})=>renderAuth(data.session));
 supabaseClient.auth.onAuthStateChange((_event,session)=>renderAuth(session));
+const backTop=document.getElementById('backTop');
+window.addEventListener('scroll',()=>{backTop.classList.toggle('visible',window.scrollY>350)});
+backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
 const menuBtn=document.getElementById('menuBtn'),navlinks=document.getElementById('navlinks');
 menuBtn.addEventListener('click',()=>navlinks.classList.toggle('open'));
 navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));
